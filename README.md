@@ -65,6 +65,18 @@ netdiag-lite/
 ├── README.md
 └── .gitignore
 ```
+## Feature documentation
+
+### `dns` — DNS lookup
+
+Resolves a hostname to its associated IP addresses (IPv4 and/or IPv6, depending on your system resolver and DNS configuration).
+
+**Syntax**
+
+```bash
+netdiag-lite dns <HOSTNAME>
+
+```
 
 ## Roadmap
 
